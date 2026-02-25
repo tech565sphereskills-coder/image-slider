@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blur Slider | GadgetX</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">GADGET<span>X</span></div>
+      <ul class="nav-links">
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">Specs</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+      <div class="menu-toggle" id="menuToggle" onclick="toggleMenu()">
+        &#9776;
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div id="bg-blur" class="bg-blur"></div>
+
+      <div class="slider-wrapper">
+        <div class="slider-container">
+          <div class="slider-track" id="track">
+            <!-- Card 1 -->
+            <div class="card active" data-color="#ff4757">
+              <img
+                src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+                alt="Sonic Beats Headphones"
+              />
+              <div class="content">
+                <span class="badge">New</span>
+                <h1>SONIC BEATS</h1>
+                <p>Immersive soundscapes at your fingertips.</p>
+                <button class="buy-btn">Pre-order ₦499,000</button>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card" data-color="#1e90ff">
+              <img
+                src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
+                alt="Quantum Watch"
+              />
+              <div class="content">
+                <span class="badge">Featured</span>
+                <h1>QUANTUM WATCH</h1>
+                <p>The future of time, worn on your wrist.</p>
+                <button class="buy-btn">Buy Now ₦329,000</button>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card" data-color="#2ed573">
+              <img
+                src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=500"
+                alt="AeroPhone"
+              />
+              <div class="content">
+                <span class="badge">Hot</span>
+                <h1>AERO PHONE</h1>
+                <p>Ultra-light. Ultra-fast. Extraordinary performance.</p>
+                <button class="buy-btn">Buy Now ₦1,649,000</button>
+              </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="card" data-color="#ffa502">
+              <img
+                src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=500"
+                alt="Vector Shoes"
+              />
+              <div class="content">
+                <span class="badge">Limited</span>
+                <h1>VECTOR SHOES</h1>
+                <p>Step into velocity. Engineered for champions.</p>
+                <button class="buy-btn">Buy Now ₦249,000</button>
+              </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="card" data-color="#a29bfe">
+              <img
+                src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=500"
+                alt="NovaCam"
+              />
+              <div class="content">
+                <span class="badge">Pro</span>
+                <h1>NOVA CAM</h1>
+                <p>Capture every moment in breathtaking detail.</p>
+                <button class="buy-btn">Buy Now ₦899,000</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Navigation Controls -->
+        <div class="controls">
+          <button class="arrow" id="prevBtn" onclick="move(-1)">&#8592;</button>
+          <div class="dots" id="dots"></div>
+          <button class="arrow" id="nextBtn" onclick="move(1)">&#8594;</button>
+        </div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
